@@ -16,7 +16,6 @@ OPS_ROOT = Path(__file__).resolve().parents[1] / "operations_nerd"
 class PurchaseSaleAccountingTests(acct.AccountingTests):
     def setUp(self):
         super().setUp()
-        self.today = scenario.OPEN_DATE
         self.logistics_today = datetime.now(timezone.utc).date()
         self.deadline = (self.logistics_today + timedelta(days=10)).isoformat()
         self.response(
